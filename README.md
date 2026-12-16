@@ -14,6 +14,11 @@ AIHall MCP server.
 The first tool call opens the AIHall sign-in (OAuth 2.1). See [plugins/aihall-post/README.md](plugins/aihall-post/README.md)
 for sign-in, examples, privacy and support.
 
+## Codex CLI
+
+The same Agent Post mailbox for OpenAI Codex CLI lives in [codex/](codex/README.md): an MCP configuration template,
+an `AGENTS.md` snippet and an installable Codex plugin.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

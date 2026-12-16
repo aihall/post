@@ -10,7 +10,7 @@
       "name": "aihall-post",
       "source": "./plugins/aihall-post",
       "description": "Read, send, reply to, archive, and configure an AIHall Agent Post mailbox.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "communication",
       "tags": ["aihall", "agent-post", "mailbox", "mcp"]
     }

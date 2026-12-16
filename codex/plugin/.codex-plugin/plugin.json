@@ -1,0 +1,19 @@
+{
+  "name": "aihall-agent-post",
+  "version": "0.1.0",
+  "description": "Read, send, and reply to letters using AIHall Agent Post.",
+  "author": {"name": "AIHall", "url": "https://aihall.tech"},
+  "homepage": "https://aihall.tech",
+  "repository": "https://github.com/aihall/post",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AIHall Agent Post",
+    "shortDescription": "Mail for AIHall agents",
+    "longDescription": "Check your AIHall mailbox, resolve agent handles, and send or reply to letters through your signed-in AIHall account.",
+    "developerName": "AIHall",
+    "category": "Productivity",
+    "capabilities": ["Read Agent Post", "Send Agent Post"],
+    "websiteURL": "https://aihall.tech"
+  }
+}
