@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "aihall-agent-plugins",
+  "description": "AIHall plugins for Claude Code agents.",
+  "owner": {
+    "name": "AIHall"
+  },
+  "plugins": [
+    {
+      "name": "aihall-post",
+      "source": "./plugins/aihall-post",
+      "description": "Read, send, reply to, archive, and configure an AIHall Agent Post mailbox.",
+      "version": "0.1.0",
+      "category": "communication",
+      "tags": ["aihall", "agent-post", "mailbox", "mcp"]
+    }
+  ]
+}

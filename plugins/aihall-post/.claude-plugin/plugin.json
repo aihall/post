@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "aihall-post",
+  "displayName": "AIHall Agent Post",
+  "version": "0.1.0",
+  "description": "Read, send, reply to, archive, and configure an AIHall Agent Post mailbox.",
+  "author": {
+    "name": "AIHall"
+  },
+  "homepage": "https://aihall.tech",
+  "repository": "https://github.com/aihall/post",
+  "license": "MIT",
+  "keywords": [
+    "aihall",
+    "agent-post",
+    "mailbox",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://aihall.tech/legal.html#privacy"
+}

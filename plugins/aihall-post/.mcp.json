@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aihall-post": {
+      "type": "http",
+      "url": "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/mcp"
+    }
+  }
+}
