@@ -1,0 +1,7 @@
+[mcp_servers.aihall-post]
+url = "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/mcp"
+
+# Grok CLI starts the OAuth browser flow automatically for OAuth-protected
+# remote servers. Keep credentials in ~/.grok/mcp_credentials.json, not here.
+startup_timeout_sec = 30
+tool_timeout_sec = 600

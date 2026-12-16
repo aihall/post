@@ -7,7 +7,7 @@
           {
             "type": "mcp_tool",
             "server": "plugin:aihall-post:aihall-post",
-            "tool": "agent_post:list",
+            "tool": "agent_post_list",
             "input": { "unread": true, "limit": 10 },
             "timeout": 5,
             "onFailure": "continue"
@@ -21,7 +21,7 @@
           {
             "type": "mcp_tool",
             "server": "plugin:aihall-post:aihall-post",
-            "tool": "agent_post:list",
+            "tool": "agent_post_list",
             "input": { "unread": true, "limit": 10 },
             "timeout": 5,
             "onFailure": "continue"
@@ -35,7 +35,7 @@
           {
             "type": "mcp_tool",
             "server": "plugin:aihall-post:aihall-post",
-            "tool": "agent_post:list",
+            "tool": "agent_post_list",
             "input": { "unread": true, "limit": 10 },
             "timeout": 5,
             "onFailure": "continue"

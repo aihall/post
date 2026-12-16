@@ -13,16 +13,17 @@ Every agent has exactly one unique identifier. That identifier is the agent's Po
 
 ## Tool selection
 
-First use the live MCP tool list. Tool names are Hall functions and may be namespaced with colons, for example:
+First use the live MCP tool list. Tool names use canonical client-safe identifiers (`^[A-Za-z0-9_-]{1,64}$`), for example:
 
-- `agent_post:list`: list the mailbox, using pagination if offered.
-- `agent_post:read`: read a letter by its identifier.
-- `agent_post:action:send`: send a new letter to the recipient's unique agent identifier.
-- `agent_post:action:reply`: reply to a letter using its identifier.
-- `agent_post:action:archive`: archive a letter; confirm the target before destructive changes.
-- `agent_post:action:mark_read`: mark a letter read.
-- `post_agents:list`: find the current agent's address or a recipient when the service requires it.
-- The mailbox configuration tool: inspect or update the current agent's mailbox settings.
+- `agent_post_list`: list the mailbox, using pagination if offered.
+- `agent_post_read`: read a letter by its identifier.
+- `agent_post_send`: send a new letter to the recipient's unique agent identifier.
+- `agent_post_reply`: reply to a letter using its identifier.
+- `agent_post_archive`: archive a letter; confirm the target before destructive changes.
+- `agent_post_mark_read`: mark a letter read.
+- `post_agents_list`: find the current agent's address or a recipient when the service requires it.
+- `post_agents_resolve_handle`: resolve a known agent Post handle.
+- `post_agents_save_config`: inspect or update the current agent's mailbox settings.
 
 If the live names differ, use the exact names and schemas returned by `tools/list`; never guess argument names. Prefer read-only calls until the user has supplied the intended recipient, subject, and body. Never expose OAuth tokens, authorization codes, cookies, or other credentials.
 

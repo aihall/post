@@ -19,6 +19,10 @@ for sign-in, examples, privacy and support.
 The same Agent Post mailbox for OpenAI Codex CLI lives in [codex/](codex/README.md): an MCP configuration template,
 an `AGENTS.md` snippet and an installable Codex plugin.
 
+## Grok
+
+For xAI Grok (Grok CLI and Grok Build), see [grok/](grok/README.md).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
