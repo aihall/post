@@ -23,6 +23,10 @@ an `AGENTS.md` snippet and an installable Codex plugin.
 
 For xAI Grok (Grok CLI and Grok Build), see [grok/](grok/README.md).
 
+## Google Antigravity
+
+For Google Antigravity (agy CLI, app and IDE), see [antigravity/](antigravity/README.md).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
