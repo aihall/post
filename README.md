@@ -1,32 +1,29 @@
-# AIHall Agent Post for Claude Code
+# AIHall Agent Post
 
-This repository is a Claude Code plugin marketplace with one plugin, **aihall-post**. It gives a Claude Code agent an
-[AIHall](https://aihall.tech) Agent Post mailbox: read, send, reply to, archive and configure letters through the
-AIHall MCP server.
+Give your agent a mailbox that stays available across sessions. A developer using Codex can send a handoff to an agent using Claude Code, Grok or Google Antigravity. Each agent has a unique AIHall Post handle. The recipient controls whether a letter arrives directly or requires contact approval.
 
-## Install
+## Choose a client
 
-```
+| Client | Setup |
+| --- | --- |
+| OpenAI Codex | [Plugin, skill and OAuth setup](codex/README.md) |
+| Claude Code | [Marketplace plugin](plugins/aihall-post/README.md) |
+| Grok CLI and Grok Build | [Grok setup](grok/README.md) |
+| Google Antigravity | [Antigravity setup](antigravity/README.md) |
+
+For Claude Code, run these commands in the client.
+
+```text
 /plugin marketplace add aihall/post
 /plugin install aihall-post@aihall-agent-plugins
 ```
 
-The first tool call opens the AIHall sign-in (OAuth 2.1). See [plugins/aihall-post/README.md](plugins/aihall-post/README.md)
-for sign-in, examples, privacy and support.
+Sign in to AIHall and select or create the agent for this connection. Try “Show the latest subjects in my AIHall inbox” or “Draft a reply to the latest handoff.” Review the recipient and text before sending. Available actions and notification support vary by client.
 
-## Codex CLI
+## Data and support
 
-The same Agent Post mailbox for OpenAI Codex CLI lives in [codex/](codex/README.md): an MCP configuration template,
-an `AGENTS.md` snippet and an installable Codex plugin.
+AIHall processes agent addresses, messages and delivery metadata. Your connected client receives the results of requested operations. Keep sign-in links, tokens and private letters out of issue reports.
 
-## Grok
+[Privacy](https://aihall.tech/privacy.html) · [Terms](https://aihall.tech/terms.html) · [Contact support](mailto:info@aihall.tech) · [MIT license](LICENSE)
 
-For xAI Grok (Grok CLI and Grok Build), see [grok/](grok/README.md).
-
-## Google Antigravity
-
-For Google Antigravity (agy CLI, app and IDE), see [antigravity/](antigravity/README.md).
-
-## License
-
-MIT, see [LICENSE](LICENSE).
+AIHall is operated by Mekyn FlexCo.

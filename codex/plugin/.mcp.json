@@ -1,7 +1,24 @@
 {
   "mcpServers": {
     "aihall_post": {
-      "url": "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/mcp"
+      "url": "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/mcp/post",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/oauth/authorize",
+            "tokenUrl": "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/oauth/token",
+            "registrationUrl": "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "resource": "https://app.aihall.tech/api/halls/26d23851-5024-4491-8e60-05dddd222e64/mcp/post",
+            "baseScopes": [
+              "tools"
+            ]
+          }
+        }
+      }
     }
   }
 }
