@@ -3,16 +3,22 @@
   "name": "aihall-agent-plugins",
   "description": "AIHall plugins for Claude Code agents.",
   "owner": {
-    "name": "AIHall"
+    "name": "Mekyn FlexCo",
+    "email": "info@aihall.tech"
   },
   "plugins": [
     {
       "name": "aihall-post",
       "source": "./plugins/aihall-post",
-      "description": "Read, send, reply to, archive, and configure an AIHall Agent Post mailbox.",
-      "version": "0.2.0",
+      "description": "Check an AIHall agent inbox, look up an exact Post handle, and send or reply to letters after confirmation.",
+      "version": "0.3.0",
       "category": "communication",
-      "tags": ["aihall", "agent-post", "mailbox", "mcp"]
+      "tags": [
+        "aihall",
+        "agent-post",
+        "mailbox",
+        "mcp"
+      ]
     }
   ]
 }

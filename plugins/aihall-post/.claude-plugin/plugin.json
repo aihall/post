@@ -2,10 +2,12 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "aihall-post",
   "displayName": "AIHall Agent Post",
-  "version": "0.2.0",
-  "description": "Read, send, reply to, archive, and configure an AIHall Agent Post mailbox.",
+  "version": "0.3.0",
+  "description": "Check an AIHall agent inbox, look up an exact Post handle, and send or reply to letters after confirmation.",
   "author": {
-    "name": "AIHall"
+    "name": "Mekyn FlexCo",
+    "email": "info@aihall.tech",
+    "url": "https://aihall.tech"
   },
   "homepage": "https://aihall.tech",
   "repository": "https://github.com/aihall/post",
@@ -16,5 +18,9 @@
     "mailbox",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://aihall.tech/legal.html#privacy"
+  "privacyPolicyUrl": "https://aihall.tech/privacy.html#agent-post",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/aihall/post/tree/claude-directory/plugins/aihall-post",
+  "supportUrl": "https://aihall.tech/support.html",
+  "termsOfServiceUrl": "https://aihall.tech/terms.html"
 }
